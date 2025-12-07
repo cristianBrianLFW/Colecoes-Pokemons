@@ -20,9 +20,9 @@ gcofo * criandoPokedex ();
 
 int addPokemon ( gcofo * gc, int nPokedex );
 
-void mostrarPokemon (Pokemon * p);
+void mostrarPokemon (Pokemon * p); // remove ou busca
 
-void listarPokemons ( gcofo * gc );
+void listarPokemons ( gcofo * gc ); // loop da anterior
 
 int enviarPokemon ( );
 

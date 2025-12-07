@@ -53,7 +53,7 @@ void telaAbertura (){
     printf ("( A p e r t e  Q u a l q u e r  t e c l a  p a r a  C o n t i n u a r . . . )  ");
     printf("\n");
     getchar ();
-    printf("\033[2J\033[H"); 
+    printf("\033[2J\033[H");  // esc apagar tudo  mover  linha 1 coluna 1
 
 }
 
@@ -98,9 +98,9 @@ int menuEscolha () {
         else {
             printf ("\n\nR e s p o s t a  I n v a l i d a ( C l i q u e  Q u a l q u e r  t e c l a  p a r a  C o n t i n u a r )\n\n");
     
-            getchar ();
+            getchar (); // enter
     
-            getchar();
+            getchar(); // enter 
     
             printf("\033[2J\033[H"); 
 
@@ -154,7 +154,7 @@ int addPokemon ( gcofo * gc, int nPokedex ){
     printf ("\n\n\n");
 
 
-    printf ("A t u a l m e n t e  s e u  P o k e m o n  s e  E n c o n t r a  n a  P o s i c a o %d d a  P o k e d e x \n", nPokedex);
+    printf ("A t u a l m e n t e  s e u  P o k e m o n  s e  E n c o n t r a  n a  P o s i c a o  %d   d a  P o k e d e x \n", nPokedex);
 
     printf ("\n\n\n");
 
@@ -343,21 +343,21 @@ void mostrarPokemon (Pokemon * p){
 
         printf("%s", coresPokemon[getCor ( p )]);
 
-        while ( getNome ( p ) [i] != '\0'){
-            printf ("%c ", getNome( p ) [i]);
+        while ( getNome ( p ) [i] != '\0'){ 
+            printf ("%c ", getNome( p ) [i]); 
             i++;
         }
 
         printf("\n\n");
 
-        printf("P e s o  P o k e m o n : %4.2lf\n\n", getPeso( p ));
+        printf("P e s o  P o k e m o n : %5.2lf\n\n", getPeso( p ));
 
         j = 0;
 
         printf ("A t r i b u t o s :\n");
 
         while ( j  < getNAtributos ( p )){
-            printf ("%s\n", getSAtributos( p )[j]);
+            printf ("%s\n\n", getSAtributos( p )[j]);
             j++;
         }
 
@@ -386,7 +386,7 @@ int enviarPokemon ( ){
     
     while ( valido == false ){
     
-        printf ("□═════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════□" );
+        printf ("□═════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════□\n" );
     
         printf("E s c o l h a  p o r  Q u a l   C a r a c t e r i s t i c a \n\n\n");
     

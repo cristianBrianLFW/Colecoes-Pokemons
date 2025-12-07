@@ -69,7 +69,7 @@ typedef enum _Atributos_{
 } Atributos;
 
 
-CORES_POKEMON coresPokemon = {
+CORES_POKEMON coresPokemon = {  
     "\033[91m",  // 0 FOGO
     "\033[94m",  // 1 AGUA
     "\033[93m",  // 2 ELETRICO (amarelo visível)
@@ -85,11 +85,11 @@ CORES_POKEMON coresPokemon = {
     "\033[0m"    // 12 RESET
 };
 
-int setNome (Pokemon * p, char * nome);
+int setNome (Pokemon * p, char * nome); 
 
 int setNPokedex ( Pokemon * p, int nPokedex);
 
-int setAtributos (Pokemon * p, char ** sAtributos, int nAtributos);
+int setAtributos (Pokemon * p, char ** sAtributos, int nAtributos); 
 
 int setCor ( Pokemon * p, int cor );
 

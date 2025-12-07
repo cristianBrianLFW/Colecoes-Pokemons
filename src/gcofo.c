@@ -180,7 +180,7 @@ void * gcofoRemove ( gcofo * c, void * data, int (*cmp) ( void *, void *)){
                 aux = c -> itens[i];
                 j = i;
                 while ( j < c -> numItens - 1){
-                    c->itens[j] = c ->itens[j + 1];
+                    c->itens[j] = c ->itens[j + 1]; 
                     j++;
                 }
                 c->numItens--;
